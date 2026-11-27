@@ -1,0 +1,11 @@
+Fresh local integration run (OpenJDK 21, gateway port 18880)
+GATEWAY_READY http://127.0.0.1:18880/chat model=local-eliza
+valid 200
+missing user 400
+wrong path 404
+wrong method 405
+blank 400
+wrong type 400
+sequential [200, 200, 200, 429]
+concurrent [200, 200, 200, 429, 429, 429]
+Concurrent results sorted by status, not arrival order.
